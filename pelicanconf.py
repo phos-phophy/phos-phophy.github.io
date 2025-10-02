@@ -4,6 +4,7 @@ SITESUBTITLE = "The Blog of Artem Kudisov"
 SITEURL = ""
 
 PATH = "content"
+OUTPUT_PATH = "docs"
 
 TIMEZONE = "Europe/Moscow"
 
